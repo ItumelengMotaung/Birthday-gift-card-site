@@ -1,0 +1,100 @@
+body{
+    font-family: "Happy Monkey", system-ui;
+    text-align: center;
+    background:linear-gradient(skyblue,pink);
+    color:darkgoldenrod;
+
+     
+}
+
+
+#round-image{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid pink;
+    
+    
+}
+h1,h2,h4,p{                                /*group selector for all these elements because we want them to have the same styles */
+    text-shadow: 0px 0px 1px black;      
+}
+
+#bday-age{
+    background-color: pink;
+    padding:5px 10px;
+    border-radius: 5px;
+    margin-top: 5px 0px 10px 0px;
+}
+#bday-date{
+    
+    background-color: pink;
+    padding:5px 10px;
+    border-radius: 5px;
+    margin:0px;
+
+}
+
+#header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.gift-section{
+    margin-top: 50px;
+}
+
+.gift-photo{
+    width: 400px;
+    border:6px solid whitesmoke;
+    border-radius: 10px;
+    background-image: url("9afe4a9b-3643-4973-9e8a-f3fb59bf89c8.jpg");
+    height: 400px;
+    margin: 0 auto;
+    background-size: cover;    /*This makes the photo fit into the screen*/
+   
+}
+
+#gift-photo-happy:hover{
+    background-image: url(Happy\ So\ Excited\ GIF.gif);
+
+}
+
+#gift-photo-hot:hover{
+    background-image: url("Love\ You\ Reaction\ GIF\ by\ Bounce.gif");
+
+}
+
+#gift-photo-genius:hover{
+    background-image: url("genius\ GIF.gif");
+}
+
+#gift-photo-badass:hover{
+    background-image: url("Ha\ Ha\ Lol\ GIF.gif");
+}
+
+#gift-photo-cheers{
+    height: 200px;
+    
+
+}
+
+#gift-photo-cheers:hover{
+    background-image: url("cheers\ GIF.gif");
+}
+
+#footer{
+    width: 400px;
+    margin:40px auto 20px;
+    font-style: italic;
+
+    
+}
+
+a {
+    color:darkgoldenrod;
+
+}
